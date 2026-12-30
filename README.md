@@ -1,7 +1,3 @@
-# AICT-Lab-11
-Marksheet Caluculator in C++
-
-
 #include <iostream>
 using namespace std; 
 int main() {
